@@ -429,9 +429,9 @@ a{color:inherit}
 } // fin init
 
 Promise.all([
-  fetch('geo/adm1_ethiopia.geojson').then(function(r){return r.json();}),
-  fetch('geo/adm2_ethiopia.geojson').then(function(r){return r.json();}),
-  fetch('geo/adm3_ethiopia.geojson').then(function(r){return r.json();})
+  fetch('geo/light/adm1_ethiopia.geojson').then(function(r){return r.json();}),
+  fetch('geo/light/adm2_ethiopia.geojson').then(function(r){return r.json();}),
+  fetch('geo/light/adm3_ethiopia.geojson').then(function(r){return r.json();})
 ]).then(function(results){
   init(results[0], results[1], results[2]);
 }).catch(function(e){
