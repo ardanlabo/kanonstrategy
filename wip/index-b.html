@@ -242,6 +242,7 @@ window.addEventListener('load', function () {
     pitch: 28, bearing: -6, interactive: false, attributionControl: false
   });
 
+  window._kmap = map;
   function paint(layer, prop, val) { try { map.setPaintProperty(layer, prop, val); } catch (e) {} }
 
   function tune() {
