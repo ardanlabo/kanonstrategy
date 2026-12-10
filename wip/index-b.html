@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="kanon">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Kanon Strategy · Decision support for humanitarian coordination</title>
+<meta name="description" content="Kanon Strategy helps humanitarian coordination in the Horn of Africa decide: coordination tools, accountability frameworks, actor and coverage maps, risk indices and AI training for NGO teams.">
+<script>
+  try { var m = localStorage.getItem('kanon-mode'); if (m === 'light' || m === 'dark' || m === 'kanon') document.documentElement.setAttribute('data-theme', m); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,400;75,700;100,400;100,700&display=swap" rel="stylesheet">
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/modes.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap nav">
+    <a href="./index-b.html" class="brand" aria-label="Kanon Strategy home">
+      <svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke-width="2"><circle cx="60" cy="60" r="50"/><circle cx="60" cy="60" r="32" stroke-width="1.8"/><circle cx="60" cy="60" r="16" stroke-width="1.8"/></g><g><circle cx="60" cy="60" r="4"/><circle cx="60" cy="10" r="5.5"/><circle cx="103.3" cy="85" r="5.5"/><circle cx="16.7" cy="85" r="5.5"/><circle cx="87.7" cy="44" r="4"/><circle cx="60" cy="92" r="4"/><circle cx="32.3" cy="44" r="4"/><circle cx="60" cy="44" r="2.8"/><circle cx="73.9" cy="68" r="2.8"/><circle cx="46.1" cy="68" r="2.8"/></g></svg>
+      <span>Kanon Strategy</span>
+    </a>
+    <div class="right">
+      <div class="links">
+        <a href="#what">What we do</a>
+        <a href="coordination.html">Coordination platforms</a>
+        <a href="#proof">Proof</a>
+        <a href="#contact">Get in touch</a>
+      </div>
+      <div class="modes" role="group" aria-label="Display mode">
+        <button type="button" data-mode="kanon">Kanon</button>
+        <button type="button" data-mode="light">Light</button>
+        <button type="button" data-mode="dark">Dark</button>
+      </div>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav>
+          <a href="#what">What we do</a>
+          <a href="coordination.html">Coordination platforms</a>
+          <a href="#proof">Proof</a>
+          <a href="#method">How we work</a>
+          <a href="#contact">Get in touch</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</div>
+
+<header class="stage" id="top">
+  <div class="sticky">
+    <div class="map-still"></div>
+    <div id="map" aria-hidden="true"></div>
+    <div class="hero-text">
+      <div class="wrap">
+        <p class="kicker">Decision support for humanitarian coordination in the Horn of Africa</p>
+        <h1 class="line s1">Field knowledge<span class="sq" aria-hidden="true"></span><span class="sr">.</span><br>Engineering rigour<span class="sq" aria-hidden="true"></span><span class="sr">.</span></h1>
+        <p class="line s2"><span class="soft">From what is decided today</span><br>to what comes next<span class="sq" aria-hidden="true"></span></p>
+      </div>
+    </div>
+    <span class="cue">Scroll</span>
+  </div>
+</header>
+
+<main>
+<section class="block" id="what">
+  <div class="wrap">
+    <p class="label">What we do</p>
+    <h2>Coordinate. Understand. See. Anticipate.</h2>
+    <p class="intro">We help coordination bodies and NGOs decide: we keep platforms on track, show who works with whom and make visible where to act.</p>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="num">1</span>
+        <h3>Coordinate</h3>
+        <p>Keep coordination platforms on track: what was decided, who follows up and what the next chair inherits.</p>
+        <ul>
+          <li><a href="coordination.html">Coordination tool</a> <span class="tag">for platform secretariats</span></li>
+          <li><a href="#contact">Accountability, peer review and handover between chairs</a></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <span class="num">2</span>
+        <h3>Understand</h3>
+        <p>See who does what, with whom, and where relationships block action.</p>
+        <ul>
+          <li><a href="../rhizome.html">Actor map</a> <span class="tag">relationships between organisations</span></li>
+          <li><a href="../4w.html">Who does what where</a></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <span class="num">3</span>
+        <h3>See</h3>
+        <p>Make risks and gaps visible so you can decide where to act first.</p>
+        <ul>
+          <li><a href="../lmri.html">Last mile risk index</a></li>
+          <li><a href="../coverage.html">Coverage maps</a></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <span class="num">4</span>
+        <h3>Anticipate</h3>
+        <p class="tag">What we are building</p>
+        <p>Coordination data, recorded cleanly over time, is what makes it possible to look ahead. This is the direction of our work.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block tinted" id="equip">
+  <div class="wrap equip">
+    <div>
+      <p class="label">Equip your teams</p>
+      <h2>AI for NGO teams.</h2>
+    </div>
+    <div>
+      <p>A six-week programme built on your own documents. Teams learn what AI does well, where it fails and what must never go into it.</p>
+      <p style="margin-top: 20px"><a href="../training.html" class="btn">See the programme</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="proof">
+  <div class="wrap">
+    <p class="label">Proof</p>
+    <h2>What we have delivered.</h2>
+    <div class="proof-grid">
+      <div class="figure">
+        <span class="big">5 to 9</span>
+        <p>Out of 10 participants spotted what a source document left out, before and after our AI training.</p>
+        <span class="src">PUI Ethiopia, AI training, 2026.</span>
+      </div>
+      <div class="figure">
+        <!-- TO VERIFY before going live: number of indicators in the delivered framework -->
+        <span class="big">[12]</span>
+        <p>Indicators in the accountability framework we designed and delivered for the chairs of an area-based coordination system.</p>
+        <span class="src">An INGO forum in Ethiopia, 2026.</span>
+      </div>
+      <div class="figure">
+        <span class="big">10+</span>
+        <p>Years of field work in humanitarian response and coordination.</p>
+        <span class="src">Horn of Africa.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block tinted" id="method">
+  <div class="wrap">
+    <p class="label">How we work</p>
+    <h2>We start from the decision, not the data.</h2>
+    <ol class="steps">
+      <li><h3>Listen</h3><p>We meet the people who decide and ask what they cannot decide today.</p></li>
+      <li><h3>Show</h3><p>We demonstrate on your own case before you commit to anything.</p></li>
+      <li><h3>Build</h3><p>We set up the tool or framework around your platform and your data.</p></li>
+      <li><h3>Follow</h3><p>We stay with you as it runs. Your data stays yours.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block close" id="contact">
+  <svg class="close-mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke-width="2"><circle cx="60" cy="60" r="50"/><circle cx="60" cy="60" r="32" stroke-width="1.8"/><circle cx="60" cy="60" r="16" stroke-width="1.8"/></g><g><circle cx="60" cy="60" r="4"/><circle cx="60" cy="10" r="5.5"/><circle cx="103.3" cy="85" r="5.5"/><circle cx="16.7" cy="85" r="5.5"/><circle cx="87.7" cy="44" r="4"/><circle cx="60" cy="92" r="4"/><circle cx="32.3" cy="44" r="4"/><circle cx="60" cy="44" r="2.8"/><circle cx="73.9" cy="68" r="2.8"/><circle cx="46.1" cy="68" r="2.8"/></g></svg>
+  <div class="wrap" style="position: relative">
+    <h2>Tell us what decision you cannot make today.</h2>
+    <p class="intro" style="margin-bottom: 24px">A direct conversation about your work and whether we can help.</p>
+    <div class="channels">
+      <a class="mail" href="mailto:contact@kanonstrategy.com">contact@kanonstrategy.com</a>
+      <!-- TO DO: exact URL of the Kanon company page -->
+      <a href="#" rel="noopener">Kanon Strategy on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Kanon Strategy FZE</span>
+    <span><a href="mailto:contact@kanonstrategy.com">contact@kanonstrategy.com</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.modes button');
+  function mark() {
+    var cur = root.getAttribute('data-theme');
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.mode === cur ? 'true' : 'false'); });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      root.setAttribute('data-theme', b.dataset.mode);
+      try { localStorage.setItem('kanon-mode', b.dataset.mode); } catch (e) {}
+      mark();
+      if (window.kanonMapMode) window.kanonMapMode(b.dataset.mode);
+    });
+  });
+  mark();
+
+  // Scroll handover between the two statements (desktop, full motion only)
+  var s1 = document.querySelector('.s1'), s2 = document.querySelector('.s2'), stage = document.querySelector('.stage');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function onScroll() {
+    if (still.matches || window.innerWidth <= 900) { s1.style.transform = ''; s1.style.opacity = ''; s2.style.transform = ''; s2.style.opacity = ''; return; }
+    var span = stage.offsetHeight - window.innerHeight;
+    var p = Math.min(1, Math.max(0, window.scrollY / span));
+    var a = Math.min(1, p / 0.6);
+    s1.style.transform = 'translateY(' + (-a * 34) + 'vh) scale(' + (1 - a * 0.68) + ')';
+    s1.style.opacity = String(1 - a * 0.25);
+    var b = Math.min(1, Math.max(0, (p - 0.3) / 0.45));
+    s2.style.opacity = String(b);
+    s2.style.transform = 'translateY(' + ((1 - b) * 40) + 'px)';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+</script>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.js" defer></script>
+<script>
+window.addEventListener('load', function () {
+  if (typeof mapboxgl === 'undefined' || window.innerWidth <= 900) return;
+  var slow = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
+  if (slow) return;
+
+  var HORN = ['ET', 'SO', 'DJ', 'ER', 'KE', 'SS', 'SD', 'UG', 'YE'];
+  var STYLES = {
+    kanon: 'mapbox://styles/mapbox/light-v11',
+    light: 'mapbox://styles/mapbox/light-v11',
+    dark: 'mapbox://styles/mapbox/navigation-night-v1'
+  };
+  var mode = document.documentElement.getAttribute('data-theme') || 'kanon';
+
+  mapboxgl.accessToken = 'pk.eyJ1IjoiYmV5b25kYXJkYW4iLCJhIjoiY21tdDc3cnJhMWNhaDJwcjJxNmpvZTlkZSJ9.Soxwar_-MHR3fTvqG5ePGQ';
+  var el = document.getElementById('map');
+  var map = new mapboxgl.Map({
+    container: 'map', style: STYLES[mode],
+    bounds: [[22, -4], [54, 19]],
+    fitBoundsOptions: { padding: { top: 80, bottom: 40, left: Math.round(window.innerWidth * 0.3), right: 20 } },
+    pitch: 28, bearing: -6, interactive: false, attributionControl: false
+  });
+
+  function paint(layer, prop, val) { try { map.setPaintProperty(layer, prop, val); } catch (e) {} }
+
+  function tune() {
+    var layers = map.getStyle().layers || [];
+    layers.forEach(function (l) {
+      var id = l.id;
+      // Labels: only country names of the Horn and its neighbours
+      if (l.type === 'symbol') {
+        if (/country-label/.test(id)) {
+          try { map.setFilter(id, ['match', ['get', 'iso_3166_1'], HORN, true, false]); } catch (e) {}
+        } else {
+          map.setLayoutProperty(id, 'visibility', 'none');
+        }
+      }
+      // Roads and transit add noise at this scale
+      if (l.type === 'line' && /road|bridge|tunnel|rail|ferry|aeroway/.test(id)) map.setLayoutProperty(id, 'visibility', 'none');
+    });
+
+    if (mode === 'kanon') {
+      layers.forEach(function (l) {
+        var id = l.id;
+        if (l.type === 'background') paint(id, 'background-color', '#FBF6F9');
+        else if (l.type === 'fill' && /water/.test(id)) paint(id, 'fill-color', '#EFDDE7');
+        else if (l.type === 'fill') { paint(id, 'fill-color', '#FBF6F9'); paint(id, 'fill-opacity', 0.6); }
+        else if (l.type === 'line' && /water/.test(id)) paint(id, 'line-color', '#E7CCDA');
+        else if (l.type === 'line' && /admin-0/.test(id)) { paint(id, 'line-color', '#A0336D'); paint(id, 'line-opacity', 0.55); }
+        else if (l.type === 'line' && /admin-1/.test(id)) { paint(id, 'line-color', '#D9B3C7'); paint(id, 'line-opacity', 0.6); }
+        else if (l.type === 'symbol' && /country-label/.test(id)) { paint(id, 'text-color', '#8C1D58'); paint(id, 'text-halo-color', '#FFFFFF'); }
+        else if (l.type === 'hillshade') { paint(id, 'hillshade-shadow-color', '#E7CCDA'); paint(id, 'hillshade-highlight-color', '#FFFFFF'); }
+      });
+    }
+
+    // Addis Ababa: one marker, the place we work from
+    if (!map.getSource('kanon-base')) {
+      map.addSource('kanon-base', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'Point', coordinates: [38.7469, 9.025] }, properties: {} } });
+    }
+    var dot = mode === 'dark' ? '#D06BA0' : '#8C1D58';
+    if (!map.getLayer('kanon-base-ring')) map.addLayer({ id: 'kanon-base-ring', type: 'circle', source: 'kanon-base', paint: { 'circle-radius': 14, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-width': 1, 'circle-stroke-color': dot, 'circle-stroke-opacity': 0.5 } });
+    if (!map.getLayer('kanon-base-dot')) map.addLayer({ id: 'kanon-base-dot', type: 'circle', source: 'kanon-base', paint: { 'circle-radius': 5, 'circle-color': dot } });
+
+    el.classList.add('ready');
+  }
+
+  map.on('style.load', tune);
+
+  window.kanonMapMode = function (next) {
+    mode = next;
+    el.classList.remove('ready');
+    map.setStyle(STYLES[next], { diff: false });
+  };
+});
+</script>
+</body>
+</html>
