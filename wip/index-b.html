@@ -237,8 +237,8 @@ window.addEventListener('load', function () {
   var el = document.getElementById('map');
   var map = new mapboxgl.Map({
     container: 'map', style: STYLES[mode],
-    bounds: [[22, -4], [54, 19]],
-    fitBoundsOptions: { padding: { top: 80, bottom: 40, left: Math.round(window.innerWidth * 0.3), right: 20 } },
+    bounds: [[18, -8], [58, 22]],
+    fitBoundsOptions: { padding: { top: 70, bottom: 20, left: Math.round(window.innerWidth * 0.18), right: 0 } },
     pitch: 28, bearing: -6, interactive: false, attributionControl: false
   });
 
@@ -253,11 +253,11 @@ window.addEventListener('load', function () {
         if (/country-label/.test(id)) {
           try { map.setFilter(id, ['match', ['get', 'iso_3166_1'], HORN, true, false]); } catch (e) {}
         } else {
-          map.setLayoutProperty(id, 'visibility', 'none');
+          try { map.setLayoutProperty(id, 'visibility', 'none'); } catch (e) {}
         }
       }
       // Roads and transit add noise at this scale
-      if (l.type === 'line' && /road|bridge|tunnel|rail|ferry|aeroway/.test(id)) map.setLayoutProperty(id, 'visibility', 'none');
+      if (l.type === 'line' && /road|bridge|tunnel|rail|ferry|aeroway|admin-1/.test(id)) { try { map.setLayoutProperty(id, 'visibility', 'none'); } catch (e) {} }
     });
 
     if (mode === 'kanon') {
@@ -267,8 +267,7 @@ window.addEventListener('load', function () {
         else if (l.type === 'fill' && /water/.test(id)) paint(id, 'fill-color', '#EFDDE7');
         else if (l.type === 'fill') { paint(id, 'fill-color', '#FBF6F9'); paint(id, 'fill-opacity', 0.6); }
         else if (l.type === 'line' && /water/.test(id)) paint(id, 'line-color', '#E7CCDA');
-        else if (l.type === 'line' && /admin-0/.test(id)) { paint(id, 'line-color', '#A0336D'); paint(id, 'line-opacity', 0.55); }
-        else if (l.type === 'line' && /admin-1/.test(id)) { paint(id, 'line-color', '#D9B3C7'); paint(id, 'line-opacity', 0.6); }
+        else if (l.type === 'line' && /admin-0/.test(id)) { paint(id, 'line-color', '#C98AAB'); paint(id, 'line-opacity', 0.6); paint(id, 'line-width', 0.8); }
         else if (l.type === 'symbol' && /country-label/.test(id)) { paint(id, 'text-color', '#8C1D58'); paint(id, 'text-halo-color', '#FFFFFF'); }
         else if (l.type === 'hillshade') { paint(id, 'hillshade-shadow-color', '#E7CCDA'); paint(id, 'hillshade-highlight-color', '#FFFFFF'); }
       });
